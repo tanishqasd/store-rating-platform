@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-02T09:46:53.003Z",
+  "health": 200,
+  "spaFallback": 200,
+  "roles": [
+    {
+      "role": "ADMIN",
+      "login": 200,
+      "me": 200,
+      "logout": 200
+    },
+    {
+      "role": "USER",
+      "login": 200,
+      "me": 200,
+      "logout": 200
+    },
+    {
+      "role": "STORE_OWNER",
+      "login": 200,
+      "me": 200,
+      "logout": 200
+    }
+  ]
+}

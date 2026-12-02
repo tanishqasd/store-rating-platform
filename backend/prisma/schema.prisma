@@ -1,0 +1,60 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+enum Role {
+  ADMIN
+  USER
+  STORE_OWNER
+}
+model User {
+  id String @id @default(uuid()) @db.Uuid
+  name String @db.VarChar(60)
+  email String @unique @db.VarChar(254)
+  address String @db.VarChar(400)
+  passwordHash String
+  role Role @default(USER)
+  sessionVersion Int @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  store Store?
+  ratings Rating[]
+  sessions Session[]
+  @@index([role, name])
+  @@index([name, id])
+}
+model Store {
+  id String @id @default(uuid()) @db.Uuid
+  name String @db.VarChar(60)
+  email String @db.VarChar(254)
+  address String @db.VarChar(400)
+  ownerId String? @unique @db.Uuid
+  owner User? @relation(fields:[ownerId], references:[id], onDelete:Restrict, onUpdate:NoAction)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ratings Rating[]
+  @@index([name, id])
+}
+model Rating {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  storeId String @db.Uuid
+  rating Int
+  user User @relation(fields:[userId], references:[id], onDelete:Restrict, onUpdate:NoAction)
+  store Store @relation(fields:[storeId], references:[id], onDelete:Cascade, onUpdate:NoAction)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@unique([userId, storeId])
+  @@index([storeId, updatedAt, id])
+}
+model Session {
+  id String @id @db.Uuid
+  userId String @db.Uuid
+  expiresAt DateTime
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade, onUpdate:NoAction)
+  @@index([expiresAt])
+  @@index([userId])
+}

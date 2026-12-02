@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-02T09:48:22.857Z",
+  "encoding": "UTF8",
+  "engine": "PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit",
+  "afterPostgreSQLRestart": {
+    "users": 31,
+    "stores": 12,
+    "ratings": 75,
+    "unratedStores": 2
+  },
+  "afterTwoSeeds": {
+    "users": 31,
+    "stores": 12,
+    "ratings": 75,
+    "unratedStores": 2
+  },
+  "schemaDiff": "empty migration"
+}

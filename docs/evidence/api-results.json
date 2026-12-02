@@ -1,0 +1,1117 @@
+{
+  "numTotalTestSuites": 7,
+  "numPassedTestSuites": 7,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 89,
+  "numPassedTests": 89,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796204564582,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP stores a valid 20-character Unicode name without a database length mismatch",
+          "status": "passed",
+          "title": "stores a valid 20-character Unicode name without a database length mismatch",
+          "duration": 225.7563,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP stores a valid 60-character Unicode name without a database length mismatch",
+          "status": "passed",
+          "title": "stores a valid 60-character Unicode name without a database length mismatch",
+          "duration": 214.77510000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP registers a normal user and rejects duplicate normalized email",
+          "status": "passed",
+          "title": "registers a normal user and rejects duplicate normalized email",
+          "duration": 450.2993999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects public role injection ADMIN",
+          "status": "passed",
+          "title": "rejects public role injection ADMIN",
+          "duration": 5.882900000000063,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects public role injection STORE_OWNER",
+          "status": "passed",
+          "title": "rejects public role injection STORE_OWNER",
+          "duration": 4.9440999999997075,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP name boundary 19",
+          "status": "passed",
+          "title": "name boundary 19",
+          "duration": 3.258400000000165,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP name boundary 20",
+          "status": "passed",
+          "title": "name boundary 20",
+          "duration": 218.36449999999968,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP name boundary 60",
+          "status": "passed",
+          "title": "name boundary 60",
+          "duration": 214.91550000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP name boundary 61",
+          "status": "passed",
+          "title": "name boundary 61",
+          "duration": 4.2654999999999745,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP address boundary 400",
+          "status": "passed",
+          "title": "address boundary 400",
+          "duration": 211.45310000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP address boundary 401",
+          "status": "passed",
+          "title": "address boundary 401",
+          "duration": 3.503099999999904,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP password boundary 7",
+          "status": "passed",
+          "title": "password boundary 7",
+          "duration": 3.3501000000001113,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP password boundary 8",
+          "status": "passed",
+          "title": "password boundary 8",
+          "duration": 212.20439999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP password boundary 16",
+          "status": "passed",
+          "title": "password boundary 16",
+          "duration": 210.11760000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP password boundary 17",
+          "status": "passed",
+          "title": "password boundary 17",
+          "duration": 3.169300000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"email\":\"invalid\"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"email\":\"invalid\"}",
+          "duration": 3.0131000000001222,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"name\":\"   \"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"name\":\"   \"}",
+          "duration": 2.9107999999996537,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"address\":\"   \"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"address\":\"   \"}",
+          "duration": 2.62519999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"password\":\"abcdefgh!\"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"password\":\"abcdefgh!\"}",
+          "duration": 3.823899999999867,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"password\":\"Abcdefgh\"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"password\":\"Abcdefgh\"}",
+          "duration": 2.8651999999997315,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"email\":\"\"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"email\":\"\"}",
+          "duration": 3.192700000000059,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects invalid registration {\"password\":\"\"}",
+          "status": "passed",
+          "title": "rejects invalid registration {\"password\":\"\"}",
+          "duration": 2.4475000000002183,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP rejects incorrect login and missing authentication safely",
+          "status": "passed",
+          "title": "rejects incorrect login and missing authentication safely",
+          "duration": 7.917999999999665,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP expires JWTs and rejects forged tokens",
+          "status": "passed",
+          "title": "expires JWTs and rejects forged tokens",
+          "duration": 8.901499999999942,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "authentication and validation over HTTP"
+          ],
+          "fullName": "authentication and validation over HTTP uses HttpOnly SameSite cookies and rejects CSRF",
+          "status": "passed",
+          "title": "uses HttpOnly SameSite cookies and rejects CSRF",
+          "duration": 16.24350000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management creates USER accounts",
+          "status": "passed",
+          "title": "creates USER accounts",
+          "duration": 219.7235999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management creates ADMIN accounts",
+          "status": "passed",
+          "title": "creates ADMIN accounts",
+          "duration": 208.5256000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management creates STORE_OWNER accounts",
+          "status": "passed",
+          "title": "creates STORE_OWNER accounts",
+          "duration": 218.86509999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store name boundary 19",
+          "status": "passed",
+          "title": "enforces store name boundary 19",
+          "duration": 8.463600000000042,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store name boundary 20",
+          "status": "passed",
+          "title": "enforces store name boundary 20",
+          "duration": 8.511400000000322,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store name boundary 60",
+          "status": "passed",
+          "title": "enforces store name boundary 60",
+          "duration": 8.94760000000042,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store name boundary 61",
+          "status": "passed",
+          "title": "enforces store name boundary 61",
+          "duration": 5.914799999999559,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store address boundary 400",
+          "status": "passed",
+          "title": "enforces store address boundary 400",
+          "duration": 5.725899999999456,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management enforces store address boundary 401",
+          "status": "passed",
+          "title": "enforces store address boundary 401",
+          "duration": 6.25919999999951,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management rejects duplicate email",
+          "status": "passed",
+          "title": "rejects duplicate email",
+          "duration": 203.53009999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management creates a store and owner atomically",
+          "status": "passed",
+          "title": "creates a store and owner atomically",
+          "duration": 212.1226999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management assigns an existing unassigned owner",
+          "status": "passed",
+          "title": "assigns an existing unassigned owner",
+          "duration": 9.514500000000226,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management rejects wrong roles, missing owners and already assigned owners",
+          "status": "passed",
+          "title": "rejects wrong roles, missing owners and already assigned owners",
+          "duration": 17.838800000000447,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management rolls back duplicate-owner provisioning",
+          "status": "passed",
+          "title": "rolls back duplicate-owner provisioning",
+          "duration": 210.78150000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management returns actual dashboard counts and safe user details",
+          "status": "passed",
+          "title": "returns actual dashboard counts and safe user details",
+          "duration": 21.73620000000028,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management combines case-insensitive filters and exact role",
+          "status": "passed",
+          "title": "combines case-insensitive filters and exact role",
+          "duration": 9.228299999999763,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management sorts users by name both ways and paginates accurately",
+          "status": "passed",
+          "title": "sorts users by name both ways and paginates accurately",
+          "duration": 19.183199999999488,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management sorts users by email both ways and paginates accurately",
+          "status": "passed",
+          "title": "sorts users by email both ways and paginates accurately",
+          "duration": 18.42579999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management sorts users by address both ways and paginates accurately",
+          "status": "passed",
+          "title": "sorts users by address both ways and paginates accurately",
+          "duration": 19.554399999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management sorts users by role both ways and paginates accurately",
+          "status": "passed",
+          "title": "sorts users by role both ways and paginates accurately",
+          "duration": 19.149900000000343,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management blocks administrator access for other roles",
+          "status": "passed",
+          "title": "blocks administrator access for other roles",
+          "duration": 15.393699999999626,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "administrator management"
+          ],
+          "fullName": "administrator management blocks administrator access for other roles",
+          "status": "passed",
+          "title": "blocks administrator access for other roles",
+          "duration": 15.005400000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation lists and searches stores with correct unrated state",
+          "status": "passed",
+          "title": "lists and searches stores with correct unrated state",
+          "duration": 25.266900000000533,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating 0",
+          "status": "passed",
+          "title": "rejects invalid rating 0",
+          "duration": 5.7432000000007974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating 6",
+          "status": "passed",
+          "title": "rejects invalid rating 6",
+          "duration": 12.558100000000195,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating 1.2",
+          "status": "passed",
+          "title": "rejects invalid rating 1.2",
+          "duration": 15.055199999999786,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating \"3\"",
+          "status": "passed",
+          "title": "rejects invalid rating \"3\"",
+          "duration": 17.120499999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating true",
+          "status": "passed",
+          "title": "rejects invalid rating true",
+          "duration": 8.229199999999764,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating null",
+          "status": "passed",
+          "title": "rejects invalid rating null",
+          "duration": 8.529999999999745,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating {}",
+          "status": "passed",
+          "title": "rejects invalid rating {}",
+          "duration": 6.479099999999562,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects invalid rating undefined",
+          "status": "passed",
+          "title": "rejects invalid rating undefined",
+          "duration": 6.003099999999904,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation rejects missing rating, malformed ID, missing store and body ID injection",
+          "status": "passed",
+          "title": "rejects missing rating, malformed ID, missing store and body ID injection",
+          "duration": 30.64050000000043,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation creates and modifies exactly one rating",
+          "status": "passed",
+          "title": "creates and modifies exactly one rating",
+          "duration": 27.670000000000073,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation does not overwrite another user and aggregates correctly",
+          "status": "passed",
+          "title": "does not overwrite another user and aggregates correctly",
+          "duration": 31.369700000000194,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation handles concurrent upserts without duplicate rows",
+          "status": "passed",
+          "title": "handles concurrent upserts without duplicate rows",
+          "duration": 179.64310000000023,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation sorts calculated averages across all pages, leaves unrated last",
+          "status": "passed",
+          "title": "sorts calculated averages across all pages, leaves unrated last",
+          "duration": 22.516600000000835,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation supports store sort name in both directions",
+          "status": "passed",
+          "title": "supports store sort name in both directions",
+          "duration": 12.959200000000237,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation supports store sort email in both directions",
+          "status": "passed",
+          "title": "supports store sort email in both directions",
+          "duration": 12.032099999999446,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation supports store sort address in both directions",
+          "status": "passed",
+          "title": "supports store sort address in both directions",
+          "duration": 20.15810000000056,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation supports store sort averageRating in both directions",
+          "status": "passed",
+          "title": "supports store sort averageRating in both directions",
+          "duration": 14.08849999999984,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation scopes owner ratings and exposes only rater names",
+          "status": "passed",
+          "title": "scopes owner ratings and exposes only rater names",
+          "duration": 22.84940000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation sorts owner ratings by name",
+          "status": "passed",
+          "title": "sorts owner ratings by name",
+          "duration": 27.844900000000052,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation sorts owner ratings by rating",
+          "status": "passed",
+          "title": "sorts owner ratings by rating",
+          "duration": 24.09270000000015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation sorts owner ratings by updatedAt",
+          "status": "passed",
+          "title": "sorts owner ratings by updatedAt",
+          "duration": 30.941000000000713,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation prevents owner/admin rating manipulation and wrong role dashboards",
+          "status": "passed",
+          "title": "prevents owner/admin rating manipulation and wrong role dashboards",
+          "duration": 14.695600000000013,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation handles an unrated owner store and an unassigned owner",
+          "status": "passed",
+          "title": "handles an unrated owner store and an unassigned owner",
+          "duration": 34.96360000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "ratings, concurrency and owner isolation"
+          ],
+          "fullName": "ratings, concurrency and owner isolation persists ratings after logout/login and revokes copied cookies",
+          "status": "passed",
+          "title": "persists ratings after logout/login and revokes copied cookies",
+          "duration": 33.270400000000336,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects invalid ratings and duplicate pairs at database level",
+          "status": "passed",
+          "title": "rejects invalid ratings and duplicate pairs at database level",
+          "duration": 9.282500000000255,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests enforces foreign keys, owner role and rating role",
+          "status": "passed",
+          "title": "enforces foreign keys, owner role and rating role",
+          "duration": 9.716999999999643,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects malformed query /api/admin/users?sort=passwordHash",
+          "status": "passed",
+          "title": "rejects malformed query /api/admin/users?sort=passwordHash",
+          "duration": 4.226599999999962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects malformed query /api/stores?sort=name;DROP%20TABLE",
+          "status": "passed",
+          "title": "rejects malformed query /api/stores?sort=name;DROP%20TABLE",
+          "duration": 6.839500000000044,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects malformed query /api/stores?page=-1",
+          "status": "passed",
+          "title": "rejects malformed query /api/stores?page=-1",
+          "duration": 4.817599999999402,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects malformed query /api/stores?pageSize=1000",
+          "status": "passed",
+          "title": "rejects malformed query /api/stores?pageSize=1000",
+          "duration": 4.246399999999994,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests rejects malformed query /api/stores?name[a]=b",
+          "status": "passed",
+          "title": "rejects malformed query /api/stores?name[a]=b",
+          "duration": 6.7367999999996755,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests treats SQL injection and wildcard input as literal search text",
+          "status": "passed",
+          "title": "treats SQL injection and wildcard input as literal search text",
+          "duration": 15.666000000000167,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests handles malformed JSON without revealing internals",
+          "status": "passed",
+          "title": "handles malformed JSON without revealing internals",
+          "duration": 3.2057000000004336,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests combines owner filters case-insensitively",
+          "status": "passed",
+          "title": "combines owner filters case-insensitively",
+          "duration": 6.206299999999828,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests protects roles of associated users in the database",
+          "status": "passed",
+          "title": "protects roles of associated users in the database",
+          "duration": 6.151699999999437,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests reports health and missing routes",
+          "status": "passed",
+          "title": "reports health and missing routes",
+          "duration": 5.971300000000156,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "database constraints and hostile requests"
+          ],
+          "fullName": "database constraints and hostile requests verifies password changes, rejects old password, revokes all sessions",
+          "status": "passed",
+          "title": "verifies password changes, rejects old password, revokes all sessions",
+          "duration": 673.0992000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796204566266,
+      "endTime": 1796204571193.099,
+      "status": "passed",
+      "message": "",
+      "name": "<repository>/backend/tests/api.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "production security configuration"
+          ],
+          "fullName": "production security configuration enables Secure, HttpOnly and SameSite cookies",
+          "status": "passed",
+          "title": "enables Secure, HttpOnly and SameSite cookies",
+          "duration": 633.0978,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "production security configuration"
+          ],
+          "fullName": "production security configuration refuses an HTTP production origin",
+          "status": "passed",
+          "title": "refuses an HTTP production origin",
+          "duration": 406.48389999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "production security configuration"
+          ],
+          "fullName": "production security configuration refuses placeholder JWT secrets",
+          "status": "passed",
+          "title": "refuses placeholder JWT secrets",
+          "duration": 368.4675,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "production security configuration"
+          ],
+          "fullName": "production security configuration limits login attempts and returns consistent JSON",
+          "status": "passed",
+          "title": "limits login attempts and returns consistent JSON",
+          "duration": 1559.4935999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796204571493,
+      "endTime": 1796204574462.4937,
+      "status": "passed",
+      "message": "",
+      "name": "<repository>/backend/tests/config.test.ts"
+    }
+  ]
+}

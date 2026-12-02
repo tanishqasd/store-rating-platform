@@ -1,0 +1,680 @@
+{
+  "numTotalTestSuites": 5,
+  "numPassedTestSuites": 5,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 52,
+  "numPassedTests": 52,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796204431428,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode name characters consistently with PostgreSQL: 19",
+          "status": "passed",
+          "title": "counts Unicode name characters consistently with PostgreSQL: 19",
+          "duration": 3.461199999999735,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode name characters consistently with PostgreSQL: 20",
+          "status": "passed",
+          "title": "counts Unicode name characters consistently with PostgreSQL: 20",
+          "duration": 0.5453999999999724,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode name characters consistently with PostgreSQL: 60",
+          "status": "passed",
+          "title": "counts Unicode name characters consistently with PostgreSQL: 60",
+          "duration": 0.4098999999996522,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode name characters consistently with PostgreSQL: 61",
+          "status": "passed",
+          "title": "counts Unicode name characters consistently with PostgreSQL: 61",
+          "duration": 0.5588999999999942,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode address characters: 400",
+          "status": "passed",
+          "title": "counts Unicode address characters: 400",
+          "duration": 0.6558999999997468,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries counts Unicode address characters: 401",
+          "status": "passed",
+          "title": "counts Unicode address characters: 401",
+          "duration": 0.2903999999998632,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries name length 19 → false",
+          "status": "passed",
+          "title": "name length 19 → false",
+          "duration": 0.29030000000057044,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries name length 20 → true",
+          "status": "passed",
+          "title": "name length 20 → true",
+          "duration": 0.25860000000011496,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries name length 60 → true",
+          "status": "passed",
+          "title": "name length 60 → true",
+          "duration": 0.8010000000003856,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries name length 61 → false",
+          "status": "passed",
+          "title": "name length 61 → false",
+          "duration": 0.3708999999998923,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries address length 400 → true",
+          "status": "passed",
+          "title": "address length 400 → true",
+          "duration": 0.375,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries address length 401 → false",
+          "status": "passed",
+          "title": "address length 401 → false",
+          "duration": 0.23829999999998108,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries password length 7 → false",
+          "status": "passed",
+          "title": "password length 7 → false",
+          "duration": 0.7781999999997424,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries password length 8 → true",
+          "status": "passed",
+          "title": "password length 8 → true",
+          "duration": 0.5671000000002095,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries password length 16 → true",
+          "status": "passed",
+          "title": "password length 16 → true",
+          "duration": 0.27070000000003347,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries password length 17 → false",
+          "status": "passed",
+          "title": "password length 17 → false",
+          "duration": 0.39989999999943393,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid password abcdefgh!",
+          "status": "passed",
+          "title": "rejects invalid password abcdefgh!",
+          "duration": 0.36459999999988213,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid password Abcdefgh",
+          "status": "passed",
+          "title": "rejects invalid password Abcdefgh",
+          "duration": 0.2732000000005428,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid password         ",
+          "status": "passed",
+          "title": "rejects invalid password         ",
+          "duration": 0.27520000000004075,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid password ",
+          "status": "passed",
+          "title": "rejects invalid password ",
+          "duration": 0.2937000000001717,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid password AAAAAAAA",
+          "status": "passed",
+          "title": "rejects invalid password AAAAAAAA",
+          "duration": 0.1642999999994572,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries does not require numbers or lowercase",
+          "status": "passed",
+          "title": "does not require numbers or lowercase",
+          "duration": 0.20949999999993452,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email invalid",
+          "status": "passed",
+          "title": "rejects invalid email invalid",
+          "duration": 0.47080000000005384,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email a@",
+          "status": "passed",
+          "title": "rejects invalid email a@",
+          "duration": 0.44900000000052387,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email a@b",
+          "status": "passed",
+          "title": "rejects invalid email a@b",
+          "duration": 0.20420000000012806,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email @test.com",
+          "status": "passed",
+          "title": "rejects invalid email @test.com",
+          "duration": 0.15470000000004802,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email    ",
+          "status": "passed",
+          "title": "rejects invalid email    ",
+          "duration": 0.1499999999996362,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid email ",
+          "status": "passed",
+          "title": "rejects invalid email ",
+          "duration": 0.13810000000012224,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries normalizes emails",
+          "status": "passed",
+          "title": "normalizes emails",
+          "duration": 0.42559999999957654,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating 0",
+          "status": "passed",
+          "title": "rejects invalid rating 0",
+          "duration": 2.5438999999996668,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating 6",
+          "status": "passed",
+          "title": "rejects invalid rating 6",
+          "duration": 0.325699999999415,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating 1.5",
+          "status": "passed",
+          "title": "rejects invalid rating 1.5",
+          "duration": 0.23440000000027794,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating \"3\"",
+          "status": "passed",
+          "title": "rejects invalid rating \"3\"",
+          "duration": 0.19869999999991705,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating null",
+          "status": "passed",
+          "title": "rejects invalid rating null",
+          "duration": 0.1584000000002561,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating undefined",
+          "status": "passed",
+          "title": "rejects invalid rating undefined",
+          "duration": 0.30709999999999127,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating true",
+          "status": "passed",
+          "title": "rejects invalid rating true",
+          "duration": 0.2096000000001368,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating {}",
+          "status": "passed",
+          "title": "rejects invalid rating {}",
+          "duration": 0.22860000000036962,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects invalid rating undefined",
+          "status": "passed",
+          "title": "rejects invalid rating undefined",
+          "duration": 0.15450000000055297,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries accepts rating 1",
+          "status": "passed",
+          "title": "accepts rating 1",
+          "duration": 0.20129999999971915,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries accepts rating 5",
+          "status": "passed",
+          "title": "accepts rating 5",
+          "duration": 0.1437999999998283,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects blank required fields \"\"",
+          "status": "passed",
+          "title": "rejects blank required fields \"\"",
+          "duration": 0.31790000000000873,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects blank required fields \"   \"",
+          "status": "passed",
+          "title": "rejects blank required fields \"   \"",
+          "duration": 0.183100000000195,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects public role escalation",
+          "status": "passed",
+          "title": "rejects public role escalation",
+          "duration": 1.039199999999255,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects malformed queries",
+          "status": "passed",
+          "title": "rejects malformed queries",
+          "duration": 2.596699999999146,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "assignment validation boundaries"
+          ],
+          "fullName": "assignment validation boundaries rejects two owner assignment modes",
+          "status": "passed",
+          "title": "rejects two owner assignment modes",
+          "duration": 1.155800000000454,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796204436756,
+      "endTime": 1796204436780.1558,
+      "status": "passed",
+      "message": "",
+      "name": "<repository>/shared/validation.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "keeps the active session observer connected when logging in and out",
+          "status": "passed",
+          "title": "keeps the active session observer connected when logging in and out",
+          "duration": 253.3787999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796204437106,
+      "endTime": 1796204437359.379,
+      "status": "passed",
+      "message": "",
+      "name": "<repository>/frontend/src/auth.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions shows exact inline errors and does not send invalid input",
+          "status": "passed",
+          "title": "shows exact inline errors and does not send invalid input",
+          "duration": 169.9964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions normalizes valid input and blocks duplicate submissions",
+          "status": "passed",
+          "title": "normalizes valid input and blocks duplicate submissions",
+          "duration": 1089.4721,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions reveals and hides passwords",
+          "status": "passed",
+          "title": "reveals and hides passwords",
+          "duration": 111.35940000000028,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions renders untrusted text safely",
+          "status": "passed",
+          "title": "renders untrusted text safely",
+          "duration": 10.749499999999898,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions keeps unrated stores distinct from zero",
+          "status": "passed",
+          "title": "keeps unrated stores distinct from zero",
+          "duration": 7.592499999999745,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "form interactions"
+          ],
+          "fullName": "form interactions renders request failures and enables retry submission",
+          "status": "passed",
+          "title": "renders request failures and enables retry submission",
+          "duration": 313.78739999999925,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796204437191,
+      "endTime": 1796204438894.7874,
+      "status": "passed",
+      "message": "",
+      "name": "<repository>/frontend/src/components/ui.test.tsx"
+    }
+  ]
+}
