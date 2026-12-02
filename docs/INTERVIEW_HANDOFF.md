@@ -1,43 +1,42 @@
 # Technical interview handoff
 
-## Start and navigate the code
+## Start and source map
 
-Run `npm ci`, configure `backend/.env`, generate Prisma, apply migrations, seed explicitly, and run `npm run dev`. The root script starts Express and Vite together. Vite proxies `/api`; the frontend never talks directly to PostgreSQL. `backend/src/server.ts` connects Prisma before listening. `backend/src/app.ts` configures headers, parsing, CORS, routers and the centralized error handler. Production builds also let Express serve the frontend bundle.
+Run `npm ci`, configure `backend/.env`, generate Prisma, migrate, seed explicitly, and run `npm run dev`. Vite proxies `/api` to Express; only the backend accesses PostgreSQL.
 
-## Authentication request flow
+| Concern                                           | Source                                               |
+| ------------------------------------------------- | ---------------------------------------------------- |
+| Startup, environment and HTTP setup               | `backend/src/server.ts`, `config.ts`, `app.ts`       |
+| Login, registration, password change and logout   | `backend/src/routes/auth.ts`                         |
+| Authentication, role checks and Origin protection | `backend/src/middleware/auth.ts`                     |
+| Admin accounts/stores, details and counts         | `backend/src/routes/admin.ts`                        |
+| Ratings and aggregate store listings              | `backend/src/routes/stores.ts`, `services/stores.ts` |
+| Owner scope and customer ratings                  | `backend/src/routes/owner.ts`                        |
+| Schema, SQL constraints and seed                  | `backend/prisma/`                                    |
+| Validation shared across client/server            | `shared/validation.ts`                               |
+| Client requests, session state and route guards   | `frontend/src/api.ts`, `auth.tsx`, `main.tsx`        |
+| Forms, tables, dialogs and role pages             | `frontend/src/components/`, `pages/`                 |
 
-`frontend/src/pages/auth.tsx` validates input and sends login through `api.ts`. `backend/src/routes/auth.ts` normalizes email, looks up the account and checks bcrypt. It creates a database Session and signs a two-hour JWT identifying its user, session ID and session version. The browser stores it in an HttpOnly cookie. `/auth/me` populates `auth.tsx`; `home()` chooses the role's initial route. Tokens stay out of JavaScript storage.
+## Authentication and authorization
 
-`middleware/auth.ts` verifies signature, expiry, issuer and audience, then checks the database session and current user version. `allow()` enforces roles on every protected router. The frontend Guard improves navigation; the backend remains the security boundary. Public signup uses a strict schema without a role field and explicitly creates USER.
+Login normalizes email, checks bcrypt, creates a Session and signs a two-hour JWT containing user ID, session ID and session version. The browser sends an HttpOnly cookie; tokens stay out of localStorage. Middleware verifies HS256, expiry, issuer/audience, the database session and the current user's version. It loads the actual role, then `allow()` enforces permissions. Frontend guards support navigation; they do not grant API access. Public registration rejects a role field and always creates USER.
 
-Logout deletes the current session, invalidating copied cookies as well. Password change checks the old hash, updates it using an optimistic hash comparison, increments the version and deletes every session in a transaction. The user then logs in again. Concurrent password changes cannot silently overwrite each other using the same old password.
+Logout deletes the current session. Password change checks the current hash, updates it with an optimistic comparison, increments the version and deletes every session in one transaction. The user logs in again. Exact Origin checks and JSON-only mutations protect cookie-authenticated writes. Secure cookies and HTTPS origins are required by production configuration; hosted TLS was not tested.
 
-## Relationships and constraints
+## Database and rating flow
 
-`backend/prisma/schema.prisma` maps User, Store, Rating and Session. A store has an optional unique ownerId: an owner can manage at most one store. Ratings link users and stores, with a unique pair. SQL in `prisma/migrations` adds the rating CHECK, trimmed-name/address and normalized-email checks, and cross-table role triggers. This guards direct database writes too. Role changes are not exposed as an API, and associated roles are protected in SQL.
+User, Store, Rating and Session are normalized entities. A unique optional ownerId allows one store per owner. A rating links a user/store pair uniquely; SQL also enforces foreign keys, rating range, name/address bounds and associated roles. Owner provisioning and store creation share a transaction.
 
-Store creation accepts an existing owner or nested owner details. `routes/admin.ts` checks role/assignment and uses one transaction, so provisioning cannot leave a newly created owner behind if store creation fails. A uniqueness constraint resolves races between two requests choosing the same owner.
+Saving a rating sends `PUT /api/stores/:id/rating`. The backend validates an integer 1–5 and obtains userId from authentication. Parameterized `INSERT ... ON CONFLICT (userId,storeId) DO UPDATE` handles creation, edits and concurrent first submissions without duplicates. Store averages use PostgreSQL AVG on actual rating records, with `null` for no ratings. TanStack Query invalidation refreshes the visible directory. Owner queries derive their store scope from the authenticated owner and omit customer contact details.
 
-## Rating flow and averages
+## Filtering, sorting, validation and errors
 
-`frontend/src/pages/stores.tsx` opens a native modal dialog with a radio group. Saving sends `PUT /stores/:id/rating`. `routes/stores.ts` validates the UUID and integer 1–5 input; the user ID comes from authentication. A parameterized `INSERT ... ON CONFLICT(userId,storeId) DO UPDATE` modifies one row even for concurrent first submissions. Nobody can send another userId in the strict body.
+Strict Zod schemas whitelist query fields/directions and combine case-insensitive filters with AND. Store filters escape LIKE wildcards; admin user/owner filters use Prisma `contains`, where SQL wildcard behavior applies. Aggregate sorting runs in SQL before LIMIT/OFFSET, with ID breaking ties and unrated stores last. Count/list queries use repeatable-read transactions.
 
-`services/stores.ts` joins a grouped rating aggregate to stores and the current member's one rating. AVG is calculated in PostgreSQL, never stored. Null means no ratings; the UI renders **Not yet rated**. TanStack Query invalidation refetches the visible list after saving. Owners get only their own store's aggregate and customer names, ratings and timestamps.
-
-## Filters, sorting and pagination
-
-Shared Zod query schemas whitelist fields and directions. Filters combine with AND and case-insensitive substring matching. Prisma handles ordinary user/rating lists; store aggregates use `Prisma.sql` with bound values. The only raw SQL fragments are selected from fixed sort/direction maps. LIKE wildcards in search text are escaped. Sorting occurs in SQL before LIMIT/OFFSET, so average-rating ordering works across pages. ID breaks ties, and unreviewed stores sort last. Counts and pages use repeatable-read transactions for a consistent snapshot.
-
-## Errors, request state and accessibility
-
-`backend/src/errors.ts` turns validation, duplicate and missing-record failures into consistent responses. Unexpected errors produce a safe 500; logs contain the error type, never request bodies or passwords. `api.ts` converts network/server errors to usable UI messages. Query errors have retry controls; forms disable submission while pending and guard double submission immediately with a ref.
-
-`components/ui.tsx` contains labelled inputs, inline `aria-describedby` messages, password controls, null-safe averages, sortable headings and pagination. Native `<dialog>` supplies focus containment and Escape behavior. Ratings use actual radio inputs. React escapes user-supplied text; there is no raw HTML rendering. Responsive tables scroll within their container.
+Names use the explicit 20–60 character rule for users and stores; addresses are required and at most 400 characters. Passwords require only the specified length, uppercase and special character. Validation runs on both sides; SQL constraints provide another boundary. Centralized errors return safe status/message/field responses without hashes, stack traces or database details. React renders untrusted text safely, and forms prevent duplicate pending submissions.
 
 ## Testing and trade-offs
 
-Validation tests cover exact boundaries; React Testing Library exercises errors, normalization, duplicate prevention and password visibility. Supertest drives real Express and a separate PostgreSQL database, including authorization, transactions, aggregates, session revocation and concurrent upserts. Playwright drives real forms in Chromium, restarts the backend and checks three viewport sizes. See TESTING.md for observed results and FINAL_AUDIT.md for limits.
+The recorded suite has 52 validation/React tests, 89 real PostgreSQL/API/configuration tests and nine Chromium workflows. Tests cover permissions, boundaries, constraints, upserts, aggregates, logout/password revocation, failure recovery, three viewport sizes and backend restart persistence. Test runners guard dedicated local databases before resetting them. See TESTING.md for evidence and limitations; this final preparation reviewed the evidence without rebuilding the app or regenerating it.
 
-This is a single-process assignment: a process-local limiter, offset pagination, one shared validation file and a small service for aggregate queries are sufficient. For a much larger dataset, consider indexed search and cursor pagination; for multiple API instances, use a shared rate-limit store. These are trade-offs, not implemented claims. Password reset, store deletion/reassignment and email verification are outside the assignment. HTTPS configuration is provided but hosted TLS is not an observed test result.
-
-To change a validation rule, update `shared/validation.ts`, its boundary tests and any corresponding SQL constraint in a **new migration**. To add a sortable field, update the shared whitelist, backend map/query, UI column and ordering tests together. Do not edit an already-applied migration.
+Offset pagination, a process-local limiter and one small aggregate-query service suit this assignment. Multi-instance rate limiting, large-dataset search and hosted TLS need separate work. To change a database rule, add a migration; do not edit one already applied. Update the shared whitelist, query, UI control and ordering tests together when adding a sortable field.

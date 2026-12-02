@@ -39,3 +39,7 @@ No known reproducible critical, high or medium defect remains from this scoped r
 - Final application behavior was checked with automated browser interaction and source review. A company's policy may require disclosure of AI assistance; follow that policy. The technical handoff is intended to support an honest review and explanation of the code.
 
 See REQUIREMENTS_CHECKLIST.md for mapping, TESTING.md for commands/evidence and SUBMISSION.md for final repository/package checks.
+
+## Submission preparation
+
+The subsequent submission review kept application functionality frozen. It reconciled documentation with source/configuration and saved evidence, corrected the README browser-test port to 5181 and search semantics, repaired checklist encoding, and reviewed package exclusions, links and Git-history secret scans. It did not rebuild the app, rerun functional tests or alter the recorded evidence. No missing mandatory feature was identified; the verification limits above remain.

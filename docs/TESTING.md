@@ -9,7 +9,7 @@ Verified locally on 2 December 2026 using Windows, Node 22.13.1, npm 10.9.2, Pos
 | Real Chromium workflows                        | `npm run test:e2e`                                   | 9 passed across 1 file                                                          |
 | Backend and frontend builds                    | `npm run build`                                      | Both succeeded                                                                  |
 | Static analysis                                | `npm run lint`                                       | Passed                                                                          |
-| Formatting                                     | `npm run format:check`                               | See final audit                                                                 |
+| Formatting                                     | `npm run format:check`                               | Passed in the recorded check                                                    |
 | Dependency audit                               | `npm audit`                                          | Zero reported vulnerabilities at the recorded run                               |
 | Clean source copy                              | `npm ci`, build and unit tests                       | Installation, both builds and tests succeeded; final source recheck also passed |
 | Database/Prisma agreement                      | `prisma migrate diff` from live datasource to schema | Empty migration                                                                 |
@@ -39,10 +39,12 @@ The API runner applies migrations before testing. The browser suite migrates and
 - Administrator: all account roles, store creation, nested owner provisioning, valid/invalid owner assignments, conflicts, database counts, details, combined filters, ordering and pagination. Store ordering assertions compare full-page values and keep unrated records last.
 - Member: store search, null averages, rating creation/modification, independent users, aggregate updates, unique rows, malformed/missing IDs, persistence and eight simultaneous upserts.
 - Owner: own-store scope, individual raters, averages/counts, filtering/ordering, empty/unassigned stores, and blocked member/admin operations. Sensitive customer fields are excluded.
-- Database/security: CHECK, unique and FK rejection; role triggers; associated-role protection; SQL/wildcard injection; malformed JSON/query input; safe response fields; exact Origin checks; development cookies and production Secure configuration; production login limiter returns JSON 429 after the configured attempts.
+- Database/security: CHECK, unique and FK rejection; role triggers; associated-role protection; SQL injection and store-filter wildcard escaping; malformed JSON/query input; safe response fields; exact Origin checks; development cookies and production Secure configuration; production login limiter returns JSON 429 after the configured attempts.
 - React: inline errors; normalized submission; synchronous duplicate prevention; error recovery; password visibility; escaped text; null averages; regression coverage for the login query observer.
 - Chromium: administrator creates users, owners and stores; member registers, finds, rates and edits; backend restart and browser refresh preserve data/session; owner sees the updated score; administrator sees exact counts/details; all three roles change passwords and log out; direct forbidden routes; table controls; pagination; nested owner forms; duplicate errors; cancel links; stored XSS text; network failure/recovery; loading and empty states; keyboard/Escape; desktop 1440px, tablet 820px and mobile 390px with no page overflow. Every browser test records uncaught JavaScript errors and requires an empty error list.
 
 ## Limits
 
 Passing tests establish these cases, not universal correctness. No hosted HTTPS deployment, Safari/Firefox run, screen-reader audit, high-volume load benchmark, or independent human code review is claimed. Production cookie flags and environment rejection are tested in isolated processes; a real HTTPS cookie round trip is not. The limiter uses an in-process store. See FINAL_AUDIT.md for defect resolution and remaining scope.
+
+The final submission preparation reviewed these saved reports and the frozen source. It did not rebuild the application, rerun functional suites or refresh the dependency-service audit. The recorded results and timestamps were retained.

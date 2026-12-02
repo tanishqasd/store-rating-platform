@@ -48,7 +48,7 @@ These routes require STORE_OWNER. Store scope comes only from the authenticated 
 
 ## List parameters
 
-All list routes accept `page` (integer ≥1, maximum 100000), `pageSize` (1–50, default 10), `direction` (`asc`/`desc`) and the route's whitelisted `sort`. Default sort is `name asc`, except owner ratings (`updatedAt desc`). Unknown query keys and sort fields return 422. Filters combine with AND, with case-insensitive literal substring matching. Page totals count the entire filtered result. Out-of-range pages return empty data with accurate totals. Null averages sort last; ID breaks ties. Roles sort in enum order ADMIN, USER, STORE_OWNER.
+All list routes accept `page` (integer ≥1, maximum 100000), `pageSize` (1–50, default 10), `direction` (`asc`/`desc`) and the route's whitelisted `sort`. Default sort is `name asc`, except owner ratings (`updatedAt desc`). Unknown query keys and sort fields return 422. Filters combine with AND and are case-insensitive. Store filters escape LIKE wildcards for literal matching; admin user and owner-name filters use Prisma `contains`, where SQL wildcard behavior applies. Page totals count the entire filtered result. Out-of-range pages return empty data with accurate totals. Null averages sort last; ID breaks ties. Roles sort in enum order ADMIN, USER, STORE_OWNER.
 
 Example: `GET /admin/users?name=sharma&address=pune&role=USER&sort=email&direction=desc&page=1&pageSize=10`.
 

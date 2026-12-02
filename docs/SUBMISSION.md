@@ -1,44 +1,28 @@
-# GitHub submission readiness
+# Submission-readiness review
 
-Repository name: **store-rating-platform**. Local review is ready: all three roles, the required PostgreSQL/Express stack, migrations, explicit demo seed, source, lockfile, automated tests, role screenshots, API reference, requirements matrix, manual guide and interview handoff are included.
+Repository: **store-rating-platform**. Application behavior is frozen at implementation commit `be13b23`. This preparation changes documentation and packaging only; source, tests, dependencies, migrations, screenshots and recorded test evidence remain unchanged.
 
-## Final verification
+## Requirements and evidence
 
-| Check                   | Observed result                                                                                                                                    |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Automated tests         | **150 passed**: 52 validation/React, 89 PostgreSQL/API/configuration, 9 Chromium workflows; no skipped or flaky browser tests                      |
-| Frontend/backend builds | Both succeeded                                                                                                                                     |
-| ESLint and Prettier     | Passed after final source/document formatting                                                                                                      |
-| Clean installation      | Separate source copy without node_modules, builds or environment secrets: npm ci succeeded, then both builds and all 52 unit/frontend tests passed |
-| Compiled application    | Health and SPA fallback returned 200; login, identity and logout returned 200 for all three demo roles                                             |
-| Database persistence    | PostgreSQL restarted with the same UTF-8 data directory; 31 users, 12 stores and 75 ratings remained                                               |
-| Seed repeatability      | Two more seed runs preserved the same counts and two unrated stores                                                                                |
-| Schema agreement        | Live PostgreSQL to Prisma comparison: empty migration                                                                                              |
-| Dependency audit        | Zero reported vulnerabilities for the pinned lockfile at verification                                                                              |
-| Publication             | No Git remote, push, hosting deployment or paid infrastructure created                                                                             |
+The supplied assignment was compared with REQUIREMENTS_CHECKLIST.md, the source and the saved reports. No missing mandatory role feature, validation rule, database constraint, authorization boundary or requested sorting/filtering/pagination capability was identified. The matrix distinguishes automated results from source inspection and verification limits; it is not proof of every possible input or environment.
 
-Machine-readable results are in `docs/evidence`, with local absolute paths sanitized. The release ZIP contains source and review artifacts, without node_modules, real .env files, database clusters, test caches, builds or Git metadata. The local repository retains an actual implementation commit; no artificial history was created. Staged source was checked against the local JWT/database secrets and common token/private-key patterns before committing.
+| Check                      | Result                                                                                                                                              |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Recorded automated run     | 150 passed: 52 validation/React, 89 API/configuration, 9 Chromium; no skipped/flaky browser tests                                                   |
+| Earlier build/setup checks | Both builds, lint, formatting, clean-copy npm ci/build/unit tests and compiled-server role smoke passed                                             |
+| Database evidence          | UTF-8 PostgreSQL 17.6; restart and repeated seed preserved 31 users, 12 stores and 75 ratings; schema comparison was empty                          |
+| Dependency audit           | Saved audit reports zero findings for the recorded lockfile; no new vulnerability-service query was made in this review                             |
+| This preparation           | README commands/configuration, relative links, screenshots, report counts, lockfile agreement, source/history secret scan and ZIP contents reviewed |
+| Freeze                     | No application rebuild, redesign, feature addition or fresh functional test run in this preparation; original evidence was preserved                |
 
-## Start on this machine
+The README browser-test port was corrected to 5181, search descriptions were aligned with the actual queries, checklist encoding was repaired and machine-specific setup prose removed. No relative documentation link was broken in the final check. The source/history scan detected no local JWT/database secrets or common token/private-key patterns; public demo credentials are intentional.
 
-From `outputs/store-rating-platform`, in one terminal:
+## Package and publishing
 
-```sh
-node scripts/local-postgres.mjs
-```
+The ZIP contains the README/configuration, source, lockfile, environment templates, migrations, seed, tests, five actual screenshots and useful documentation/evidence. It excludes real `.env` files, local PostgreSQL binaries/data, node_modules, builds, caches, temporary files and Git metadata. The local repository preserves the original implementation commit plus the actual documentation-preparation commit; history and test dates were not rewritten.
 
-In a second terminal:
+Follow the README from a clean extraction. Environment templates require your own local database password and random JWT secret. All three public demo accounts use `StoreRate!2026` after explicit seeding. The manual guide and technical handoff identify the review workflows and source files.
 
-```sh
-npm run dev
-```
+No remote, push, deployment or paid infrastructure was created. GitHub publishing awaits your approval and chosen remote/visibility. Implementation used Codex assistance; follow the company's disclosure policy. This is a local assignment submission, not a production-readiness or independent human-audit claim.
 
-Open `http://127.0.0.1:5180`. Local dependencies and the ignored environment configuration were prepared during verification. For a downloaded ZIP or clean clone, follow the README first; the archive intentionally contains only environment templates. All demo accounts use `StoreRate!2026`: `admin@storerate.local`, `user@storerate.local`, `owner@storerate.local`.
-
-## Before a GitHub push
-
-Choose your own repository under the company's requested visibility, inspect the source and audit, and confirm any AI-use requirements. No push is authorized or performed by this handoff. An eventual push needs your chosen remote and approval.
-
-Implementation was produced with Codex assistance. The test results record commands actually executed. Understand the code and follow the company's disclosure policy; the interview handoff identifies the main flows and files.
-
-The remaining verification limits are production HTTPS/TLS, other browser engines, assistive-technology use and high-volume load. Store editing/deletion, owner reassignment and account recovery are outside the requested scope. See FINAL_AUDIT.md for details.
+Remaining limits: hosted HTTPS/Secure-cookie round trip, Firefox/Safari, screen-reader use and load testing. See FINAL_AUDIT.md for details.
