@@ -43,3 +43,7 @@ See REQUIREMENTS_CHECKLIST.md for mapping, TESTING.md for commands/evidence and 
 ## Submission preparation
 
 The subsequent submission review kept application functionality frozen. It reconciled documentation with source/configuration and saved evidence, corrected the README browser-test port to 5181 and search semantics, repaired checklist encoding, and reviewed package exclusions, links and Git-history secret scans. It did not rebuild the app, rerun functional tests or alter the recorded evidence. No missing mandatory feature was identified; the verification limits above remain.
+
+## GitHub-publication verification
+
+The later publication request required a fresh reproducibility run. It passed dependency installation, both builds, lint, isolated PostgreSQL migrations/seeding, 52 validation/React tests, 89 API/configuration tests and nine browser workflows. A new audit found zero reported dependency vulnerabilities. All three seeded accounts were verified and nine screenshots captured from the compiled UI. The application source and dependency lockfile remain unchanged; [fresh verification evidence](evidence/github-verification.json) distinguishes this run from the original reports. Hosted deployment and the other verification limits above remain unchanged.

@@ -48,3 +48,7 @@ The API runner applies migrations before testing. The browser suite migrates and
 Passing tests establish these cases, not universal correctness. No hosted HTTPS deployment, Safari/Firefox run, screen-reader audit, high-volume load benchmark, or independent human code review is claimed. Production cookie flags and environment rejection are tested in isolated processes; a real HTTPS cookie round trip is not. The limiter uses an in-process store. See FINAL_AUDIT.md for defect resolution and remaining scope.
 
 The final submission preparation reviewed these saved reports and the frozen source. It did not rebuild the application, rerun functional suites or refresh the dependency-service audit. The recorded results and timestamps were retained.
+
+## Fresh GitHub-publication check
+
+The subsequent publication task explicitly required new checks. From a clean source archive extraction and a separate UTF-8 PostgreSQL cluster, `npm ci`, both builds, migrations, seed, lint, all 52 validation/React tests, all 89 API/configuration tests and all nine Chromium workflows passed again. A fresh dependency audit reported zero findings. The three seeded demo accounts were verified in the compiled UI, and nine representative screenshots were captured with no uncaught JavaScript errors. This is a repeat of the same 150 cases, not 150 additional unique tests. See [github-verification.json](evidence/github-verification.json). The existing development database was not reset or modified.

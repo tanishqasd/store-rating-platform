@@ -1,0 +1,56 @@
+{
+  "verificationCompletedAt": "2026-12-02T11:06:44.830Z",
+  "verifiedSourceCommit": "4811645125689f5a40c601af3a68fdd06b14cfe7",
+  "environment": "Windows; Node 22.13.1; npm 10.9.2; isolated UTF-8 PostgreSQL 17.6; Chromium 145",
+  "isolation": "Clean Git source archive extraction; dedicated PostgreSQL cluster; existing development data was not modified.",
+  "freshChecks": {
+    "dependencyInstall": "npm ci passed",
+    "backendBuild": "passed",
+    "frontendBuild": "passed",
+    "migrations": "applied to fresh isolated databases",
+    "seed": "passed",
+    "lint": "passed",
+    "validationAndReact": 52,
+    "postgresqlApiAndConfiguration": 89,
+    "chromiumWorkflows": 9,
+    "totalTests": 150,
+    "browserSkipped": 0,
+    "browserFlaky": 0,
+    "dependencyAuditFindings": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "compiledDemoRoleLogins": [
+      "ADMIN",
+      "USER",
+      "STORE_OWNER"
+    ],
+    "uncaughtJavaScriptErrorsDuringDemoCapture": 0
+  },
+  "freshReportSha256": {
+    "unit-results.json": "678ab356a5b1a20061611cc8ad0064f0d81ac3840b21de936dcb2bb091105ca4",
+    "api-results.json": "fd20f2789100ccc1c948f558bf4f8d501d39c42ba34d67a9f0971c4b1b278624",
+    "browser-results.json": "ddfbe6486fec133037f4b3399f554b33509d07252e0893f86c9e0fe71207da3f"
+  },
+  "screenshots": [
+    "login.png",
+    "registration.png",
+    "admin-dashboard.png",
+    "admin-users.png",
+    "admin-stores.png",
+    "member-directory.png",
+    "rating-submission.png",
+    "member-mobile.png",
+    "owner-dashboard.png"
+  ],
+  "notes": [
+    "Fresh results are from this publication-preparation run; earlier detailed reports retain their original dates.",
+    "Fresh raw report paths are local scratch artifacts and were not copied into the source repository.",
+    "No application feature or dependency changes.",
+    "No hosted application deployment."
+  ]
+}

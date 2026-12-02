@@ -1,28 +1,30 @@
-# Submission-readiness review
+# GitHub submission
 
-Repository: **store-rating-platform**. Application behavior is frozen at implementation commit `be13b23`. This preparation changes documentation and packaging only; source, tests, dependencies, migrations, screenshots and recorded test evidence remain unchanged.
+Repository: [tanishqasd/store-rating-platform](https://github.com/tanishqasd/store-rating-platform). Visibility: public. Branch: `main`. The original implementation and documentation-review commits are retained; publication adds only actual documentation, screenshot and verification work. No history was rewritten or backdated.
 
-## Requirements and evidence
+## Verification
 
-The supplied assignment was compared with REQUIREMENTS_CHECKLIST.md, the source and the saved reports. No missing mandatory role feature, validation rule, database constraint, authorization boundary or requested sorting/filtering/pagination capability was identified. The matrix distinguishes automated results from source inspection and verification limits; it is not proof of every possible input or environment.
+The supplied assignment, requirements matrix, source and recorded evidence were reviewed. No missing mandatory role feature, validation rule, database constraint, authorization boundary or requested sorting/filtering/pagination capability was identified. Verification is limited to the cases and environment documented in FINAL_AUDIT.md.
 
-| Check                      | Result                                                                                                                                              |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Recorded automated run     | 150 passed: 52 validation/React, 89 API/configuration, 9 Chromium; no skipped/flaky browser tests                                                   |
-| Earlier build/setup checks | Both builds, lint, formatting, clean-copy npm ci/build/unit tests and compiled-server role smoke passed                                             |
-| Database evidence          | UTF-8 PostgreSQL 17.6; restart and repeated seed preserved 31 users, 12 stores and 75 ratings; schema comparison was empty                          |
-| Dependency audit           | Saved audit reports zero findings for the recorded lockfile; no new vulnerability-service query was made in this review                             |
-| This preparation           | README commands/configuration, relative links, screenshots, report counts, lockfile agreement, source/history secret scan and ZIP contents reviewed |
-| Freeze                     | No application rebuild, redesign, feature addition or fresh functional test run in this preparation; original evidence was preserved                |
+The publication check used a clean source archive extraction and a separate UTF-8 PostgreSQL cluster. It passed:
 
-The README browser-test port was corrected to 5181, search descriptions were aligned with the actual queries, checklist encoding was repaired and machine-specific setup prose removed. No relative documentation link was broken in the final check. The source/history scan detected no local JWT/database secrets or common token/private-key patterns; public demo credentials are intentional.
+- `npm ci`, backend/frontend production builds and lint.
+- Database migrations and explicit seed.
+- 52 validation/React tests, 89 API/configuration tests and nine Chromium workflows: the same **150 test cases passed again**, with no skipped/flaky browser tests.
+- All three intentionally seeded demo logins through the compiled UI.
+- A fresh dependency audit with zero reported findings.
+- Nine actual screenshots, covering login, registration, administrator overview, user/store management, member directory, rating submission, owner dashboard and mobile.
 
-## Package and publishing
+See [fresh verification](evidence/github-verification.json). Earlier detailed reports retain their original timestamps. The browser suite verifies rating/session persistence after backend restart; earlier PostgreSQL restart and seed-repeatability checks are retained in the database evidence. The existing development database was not reset or modified.
 
-The ZIP contains the README/configuration, source, lockfile, environment templates, migrations, seed, tests, five actual screenshots and useful documentation/evidence. It excludes real `.env` files, local PostgreSQL binaries/data, node_modules, builds, caches, temporary files and Git metadata. The local repository preserves the original implementation commit plus the actual documentation-preparation commit; history and test dates were not rewritten.
+## Included files and safeguards
 
-Follow the README from a clean extraction. Environment templates require your own local database password and random JWT secret. All three public demo accounts use `StoreRate!2026` after explicit seeding. The manual guide and technical handoff identify the review workflows and source files.
+Source, lockfile, environment templates, migrations, seed, tests, screenshots and useful documentation/evidence are included. Real `.env` files, local binaries/databases, node_modules, builds, caches, temporary files and Git metadata are excluded from the source ZIP. CLI authentication is kept outside the repository. Source, staged files and Git-history blobs are scanned before publication; public local-demo credentials are intentional.
 
-No remote, push, deployment or paid infrastructure was created. GitHub publishing awaits your approval and chosen remote/visibility. Implementation used Codex assistance; follow the company's disclosure policy. This is a local assignment submission, not a production-readiness or independent human-audit claim.
+Application source, test logic, migrations and dependencies are unchanged from the verified implementation. Documentation now includes the actual clone URL and all requested screenshots. No license was added. Implementation used Codex assistance; follow the company's disclosure policy.
 
-Remaining limits: hosted HTTPS/Secure-cookie round trip, Firefox/Safari, screen-reader use and load testing. See FINAL_AUDIT.md for details.
+## Local evaluation
+
+Follow the [README](../README.md) from a clean clone. Configure your own database password and a random JWT secret. All three demo accounts use `StoreRate!2026` after explicit seed: `admin@storerate.local`, `user@storerate.local`, `owner@storerate.local`.
+
+The repository publishes source only. No application deployment, cloud database or paid infrastructure is created. Hosted HTTPS/Secure-cookie round trips, other browser engines, screen-reader use and load testing remain unverified. This is not a production-readiness or independent human-audit claim.
